@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p align="left"><sub>Last updated: 2026-09-25 (JST)</sub></p>
+<p align="left"><sub>Last updated: 2026-10-02 (JST)</sub></p>
 
 ## About Me
 
@@ -76,9 +76,9 @@ KADOKAWAドワンゴ情報工科学院 東京校 IT総合コースで学んで�
 | React / MediaPipe | `any-face-dice` の `package.json` |
 | React / QR code | `MD2QR` の `package.json` |
 | Chrome Extension | `ChromeWearGlasses`, `reddit-native-en-jp` の `manifest.json` と拡張機能実装 |
-| Spring Boot / JPA | `OrderRoom` の `pom.xml` と entity / controller 実装 |
+| Spring Boot / JPA | `OrderRoom` の `backend/orderroom-backend/pom.xml` と entity / controller 実装 |
 | Java CLI / Git workflow | `GitPatch` の `src/*.java` と Git hook sample |
-| Django REST Framework / JWT | `team-6-fullstack-release` の `requirements.txt` と API 実装 |
+| Django REST Framework / JWT | `team-6-fullstack-release` の `backend/requirements.txt` と API 実装 |
 | FastAPI / Python | `Tour-Rail` の `backend/requirements.txt` |
 | Swift / SwiftUI | `Jacke-ru` の Swift 実装 |
 | Three.js | `Lofi-race` の `package.json` |
