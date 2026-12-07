@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p align="left"><sub>Last updated: 2026-10-02 (JST)</sub></p>
+<p align="left"><sub>Last updated: 2026-12-08 (JST)</sub></p>
 
 ## About Me
 
@@ -94,6 +94,12 @@ KADOKAWAドワンゴ情報工科学院 東京校 IT総合コースで学んで�
 - 興味の幅は広いですが、制作物では「何を解決するか」「誰が使うか」を先に置くようにしています。
 
 ## Featured Projects
+
+### 旬間（SHUNKAN）｜TechJam 2026 グランプリ
+
+6チームが参加した TechJam 2026 で、Aチームのリーダーとして10日間の開発を進め、グランプリを受賞しました。Django で、やりたいことの締切をカウントダウンし、達成したタスクを写真とひとことと一緒に振り返れる Web アプリを制作しました。
+
+[学校の公式受賞レポート](https://kadokawadwango-it-academy.jp/blog/20261125/13825/) · [チームのリポジトリ](https://github.com/KDGT2026-Summer-Techjam/SHUNKAN)
 
 <table>
   <tr>
